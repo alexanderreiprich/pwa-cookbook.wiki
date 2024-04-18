@@ -11,6 +11,7 @@ User Stories:
 - Ich möchte als User nach Rezepten suchen können
 - Ich möchte als User Rezepte favorisieren können
 - Ich möchte als User eine Ansicht an favorisierten Rezepten haben
+- Ich möchte als User, dass meine Favorisierungen persistieren (gespeichert werden)
 - Ich möchte als User meine favorisierten Rezepte mit selbst gewählten Begriffen taggen können
 - Ich möchte als User meine favorisierten Rezepte nach den definierten Tags filtern und sortieren können
 - Ich möchte als User selber Rezepte erstellen können
