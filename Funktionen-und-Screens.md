@@ -1,30 +1,34 @@
 Funktionalitäten:
-  * Online DB mit allen Rezepte
+
+**Must-Have**
+  * Online DB mit allen Rezepte, lokale Speicherung eigener Rezepte
+  * Nutzeraccounts (Authentifizierung)
   * Darstellung aller Rezepte
   * Suchmöglichkeit auf der Menge aller Rezepte
   * Abspeicherung und Anzeige welche Rezepte vom Nutzer favorisiert wurden
   * Favorisierung und Entfavorisierung von Rezepten
-  * Nutzeraccounts (Authentifizierung)
-  * Tagging und Enttagging von Rezepten
-  * Filterung der favorisierten Rezepte nach Tags
-  * Erstellen von Tags
   * Erstellen, Bearbeiten und Veröffentlichen von Rezepten und dass nur die erstellende Person das Rezept bearbeiten und löschen kann
   * Löschen von Rezepten
   * Ansicht aller selbsterstellten Rezepte
-  * Exportieren von Rezepten (JSON?)
-  * Importieren von Rezepten (JSON?)
   * Übersicht eigene Rezepte mit Anzahl der Likes (Favorisierungen)
-  * Ansicht eines Rezeptes mit klarer Struktur und direkt findbarer Zutatenliste, Dauer und Schwierigkeit
-  * Kopierbare Zutatenliste (Text)
   * Zutatenmenge abhängig von gewünschter Personenzahl machen und darstellen
-  * Rezepte mit Externen teilen (über Link)
-  * Annotationen für jedes favorisierte Rezept erlauben
-  * Für jedes favorisierte Rezept Annotation anzeigen
-  * Bewerten von Rezepten (Privat) und Anzeige der Bewertung in der Rezeptansicht und Filterung/Sortierung in Überischt möglich 
-  * Öffentliche Bewertung und Anzeige von Rezepten
-  * Timerfunktion mit Pushbenachrichtigung (?)
+  * Ansicht eines Rezeptes mit klarer Struktur und direkt auffindbarer Zutatenliste, Dauer und Schwierigkeit ("Cook-Mode")
+  * Timerfunktion mit Pushbenachrichtigung
   * PWA
   * Mobile First
+
+**Nice-to-Have**
+  * Kopierbare Zutatenliste (Text)
+  * Rezepte mit Externen teilen (über Link)
+  * Tagging und Enttagging von Rezepten
+  * Filterung der favorisierten Rezepte nach Tags
+  * Erstellen von Tags
+  * Annotationen für jedes favorisierte Rezept erlauben
+  * Für jedes favorisierte Rezept Annotation anzeigen
+  * Bewerten von Rezepten (Privat) und Anzeige der Bewertung in der Rezeptansicht und Filterung/Sortierung in Übersicht möglich 
+  * Öffentliche Bewertung und Anzeige von Rezepten
+  * Exportieren von Rezepten (JSON?)
+  * Importieren von Rezepten (JSON?)
 
 Screens:
 * Home Page> Übersicht aller Rezepte, Suchfunktion, Menü, Login
