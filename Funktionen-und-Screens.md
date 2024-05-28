@@ -1,4 +1,4 @@
-Funktionalitäten:
+## Funktionalitäten
 
 **Must-Have**
   * Online DB mit allen Rezepte, lokale Speicherung eigener Rezepte
@@ -30,7 +30,9 @@ Funktionalitäten:
   * Exportieren von Rezepten (JSON?)
   * Importieren von Rezepten (JSON?)
 
-Screens:
+
+## Screens
+
 * Home Page> Übersicht aller Rezepte, Suchfunktion, Menü, Login
 * User Control Panel
 * Übersicht favorisierter Rezepte
